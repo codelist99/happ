@@ -1,4 +1,5 @@
 const organization = 'e9cd97bc-7bc8-4a23-bb2f-224a56a84d6b';
+let happSession=localStorage.getItem('happ_sid');if(!happSession){happSession=crypto.randomUUID();localStorage.setItem('happ_sid',happSession)}fetch('/api/track',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({sessionId:happSession,eventType:'page_view',path:location.pathname,affid:new URLSearchParams(location.search).get('affid'),device:innerWidth<600?'mobile':innerWidth<1000?'tablet':'desktop'}),keepalive:true});
 const offers = {
   '/oto1-e': { player: '6a217ec74b5f7e2ffd4bdb1d', product:'accelerator', price: '$197', next: '/oto2-e', delay: 173000 },
   '/oto2-e': { player: '6a217ec7c2bd4910fcbabc11', product:'recurring', price: '$97', next: '/oto3-e', delay: 207000, heading: 'Your Robinhood Account Is Being Created', alert: 'DO NOT CLOSE THIS PAGE' },
