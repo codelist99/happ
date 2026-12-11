@@ -22,5 +22,8 @@
   "homepage": "https://github.com/codelist99/happ#readme",
   "devDependencies": {
     "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
   }
 }

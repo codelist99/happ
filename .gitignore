@@ -4,3 +4,5 @@ reference-*.png
 *.log
 .vercel/
 .env*
+
+.env*
